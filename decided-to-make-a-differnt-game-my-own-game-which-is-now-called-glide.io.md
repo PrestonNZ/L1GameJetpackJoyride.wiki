@@ -1,0 +1,1 @@
+the main idea of glide.io is to make it through the poles without hitting them and you/player has to glide in the air the difficulty will be hard or easy the way it will change is that it will be faster on hard and really slow on easy
