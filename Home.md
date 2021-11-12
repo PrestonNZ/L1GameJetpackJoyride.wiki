@@ -1,8 +1,58 @@
-Welcome to the JetpackJoyride wiki!
+Welcome to the Glide.io wiki!
 
-What is the game: Jetpack joyride is a game where you have stolen something from a science facility and you need to escape but there is no end. Your obj is to survive the longest and dodge the lazers the skills for this game that you need is reaction time.
-
+What is the game: GLide.io, the point of this game is to glide thorugh the pillars eachtime you do so you gain 2 points to your name.
 Controls: movement: your character will fly with his jetpack by holding down spacebar 
+
+the veribles used: 
+ var playerXpos = 50;
+        var playerYpos = 50;
+        var playerXspeed = 5;
+        var playerYspeed = 4;
+        const PlAYER_SIZE = 20;
+        var yVel = 0;
+
+        const SPACE = 32;
+        var spacePressed = false;
+        var cPressed = false;
+
+        var pipeXpos = 300;
+        var pipeYpos = 279;
+        var pipeXspeed = 5;
+        var pipeYspeed = 4;
+        const PIPE_SIZE = 600;
+        const PIPE_WIDTH = 20;
+        const PIPE_HEIGHT = 800;
+        var yVel = 0;
+        const ENEMY_SIZE = 0;
+
+        var start = true;
+        var gamerun = true;
+        var score = 0;
+        var reset = true;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 -Vars: var playerXpos = 0;
       var playerYpos = 0;
